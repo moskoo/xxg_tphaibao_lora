@@ -4,13 +4,7 @@
 > **专为 Qwen-Image 打造的中文甜品/奶茶/糖水/蛋糕海报设计 LoRA：**
 >
 
-<!-- 这是一张图片，ocr 内容为： -->
-![](https://img.shields.io/badge/License-CreativeML%20Open%20RAIL--M-blue.svg)  
-![](https://img.shields.io/badge/Base%20Model-Qwen--Image%20(20B)-orange.svg)  
-<!-- 这是一张图片，ocr 内容为： -->
-![](https://img.shields.io/badge/Version-2.0.0-green.svg)  
-<!-- 这是一张图片，ocr 内容为： -->
-![](https://img.shields.io/badge/Topic-Food%20Poster%20Design-pink.svg)
+![](https://img.shields.io/badge/License-CreativeML%20Open%20RAIL--M-blue.svg)  ![](https://img.shields.io/badge/Base%20Model-Qwen--Image%20(20B)-orange.svg)  ![](https://img.shields.io/badge/Version-2.0.0-green.svg)  ![](https://img.shields.io/badge/Topic-Food%20Poster%20Design-pink.svg)
 
 本 LoRA 模型基于阿里通义千问团队开源的 **Qwen-Image-2512**基础模型进行微调，专注于**中式甜品、新式茶饮、广式糖水及西式蛋糕**的商业海报设计。
 
