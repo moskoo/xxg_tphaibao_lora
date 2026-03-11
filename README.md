@@ -8,7 +8,7 @@
 ![](https://img.shields.io/badge/License-CreativeML%20Open%20RAIL--M-blue.svg)  
 ![](https://img.shields.io/badge/Base%20Model-Qwen--Image%20(20B)-orange.svg)  
 <!-- 这是一张图片，ocr 内容为： -->
-![](https://img.shields.io/badge/Version-1.0.0-green.svg)  
+![](https://img.shields.io/badge/Version-2.0.0-green.svg)  
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://img.shields.io/badge/Topic-Food%20Poster%20Design-pink.svg)
 
@@ -104,9 +104,6 @@
 ```latex
 blurry text, wrong characters, distorted food, melted plastic look, low resolution, watermark, signature, messy layout, too many items, ugly font, english text mixed (if you want pure chinese), bad anatomy of food
 ```
-
-## 📷 效果展示 (Gallery)
-_(请在此处替换为您生成的真实图片)_
 
 | 类别 | 英文提示词重点 | 中文提示词重点 |
 | :--- | :--- | :--- |
